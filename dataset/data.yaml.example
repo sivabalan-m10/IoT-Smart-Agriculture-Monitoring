@@ -1,0 +1,10 @@
+# Copy this file to dataset/data.yaml and update paths and class names.
+# Use only labels that match your actual annotated dataset.
+path: ../dataset/leaf_disease
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: replace_with_your_first_disease_class
+  1: replace_with_your_second_disease_class
