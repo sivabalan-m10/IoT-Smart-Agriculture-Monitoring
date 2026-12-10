@@ -1,0 +1,1 @@
+"""Smart agriculture application modules."""
